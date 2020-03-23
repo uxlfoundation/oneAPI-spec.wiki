@@ -4,36 +4,45 @@
 * Opens
 * Release readiness
 
-  * DPC++
+  * DPC++: update extension table by Wednesday
   * oneDPL
   * oneDNN
-  * oneCCL
+  * oneCCL: ready
   * Level Zero
   * oneDAL
   * oneTBB
-  * oneVPL
-  * oneMKL
+  * oneVPL: ready
+  * oneMKL: integration on Tuesday
 
 * Governance
+
+  Forward to team for review
+  
 * Common formatting
+
+  Will look at this after .7 release. Follow TBB/DAL
+  
 * Versioning
+
+  Robert to create some substitutions for component-level versions
+  
 * Repo management
 
   * Choices:
 
-    * integrated
-    * fork
+    * oneapi-spec repo
+    * fork of oneapi-spec
     * submodule
     * unrelated repo
       
   * State
 
-    * DPC++: integrated
-    * oneDPL: integrated
+    * DPC++: oneapi-spec repo
+    * oneDPL: fork
     * oneDNN: 
-    * oneCCL: integrated
+    * oneCCL: fork
     * Level Zero: ???
-    * oneDAL: integrated
+    * oneDAL: fork
     * oneTBB: fork
-    * oneVPL: 
+    * oneVPL: oneapi-spec repo
     * oneMKL: 
