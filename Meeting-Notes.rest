@@ -1,0 +1,36 @@
+2020-03-23
+==========
+
+* Opens
+* Release readiness
+
+  * DPC++
+  * oneDPL
+  * oneDNN
+  * oneCCL
+  * Level Zero
+  * oneDAL
+  * oneTBB
+  * oneVPL
+  * oneMKL
+
+* Common formatting
+* Versioning
+* Repo management
+
+  * Choices:
+
+    * integrated
+    * fork
+    * submodule  
+  * State
+
+    * DPC++: integrated
+    * oneDPL: integrated
+    * oneDNN: 
+    * oneCCL: integrated
+    * Level Zero: ???
+    * oneDAL: integrated
+    * oneTBB
+    * oneVPL
+    * oneMKL
