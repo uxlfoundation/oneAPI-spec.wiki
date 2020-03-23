@@ -14,6 +14,7 @@
   * oneVPL
   * oneMKL
 
+* Governance
 * Common formatting
 * Versioning
 * Repo management
@@ -22,7 +23,9 @@
 
     * integrated
     * fork
-    * submodule  
+    * submodule
+    * unrelated repo
+      
   * State
 
     * DPC++: integrated
@@ -31,6 +34,6 @@
     * oneCCL: integrated
     * Level Zero: ???
     * oneDAL: integrated
-    * oneTBB
-    * oneVPL
-    * oneMKL
+    * oneTBB: fork
+    * oneVPL: 
+    * oneMKL: 
